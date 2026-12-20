@@ -103,6 +103,7 @@ All video tools: [artificin.com/ai-tools/videos](https://artificin.com/ai-tools/
 | [ElevenLabs](https://artificin.com/tools/elevenlabs) | Freemium | ElevenLabs combines AI speech generation and voice creation with creative media tools, conversational agents, and developer APIs. |
 | [Murf AI](https://artificin.com/tools/murf-ai) | From $19/month | Murf AI combines a text-to-speech API, customizable Studio voiceovers, multilingual video dubbing and enterprise conversational agents. |
 | [Speechify](https://artificin.com/tools/speechify) | Freemium | Speechify reads documents and web pages aloud and supports voice typing. |
+| [ReMynd](https://remyndai.com) | Freemium | Local photographic memory for your Mac and your AI agents. |
 
 All audio tools: [artificin.com/ai-tools/audio](https://artificin.com/ai-tools/audio)
 
